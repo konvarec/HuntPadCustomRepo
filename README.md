@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.1.43** for Dalamud API 15. Automatic LS and CWLS roster refresh now switches to each configured group and verifies the returned roster.
+Current release **0.4.1.46** for Dalamud API 15. Automatic roster refresh recovers CWLS registrations saved before the creation date was available and reports a failure after a bounded retry.
 
 ## Features
 
