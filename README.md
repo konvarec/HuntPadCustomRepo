@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.1.47** for Dalamud API 15. Optional cooperative identification divides patrol points among up to four characters and shows their assignments on the map.
+Current release **0.4.1.48** for Dalamud API 15. The compact scout window now includes a checkbox for cooperative identification.
 
 ## Features
 
