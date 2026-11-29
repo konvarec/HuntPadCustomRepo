@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.1.36** for Dalamud API 15. The player pause settings group exclusions for friends, LS, CWLS, and individually selected characters in a shared section.
+Current release **0.4.1.43** for Dalamud API 15. Automatic LS and CWLS roster refresh now switches to each configured group and verifies the returned roster.
 
 ## Features
 
