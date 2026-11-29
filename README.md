@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.1.46** for Dalamud API 15. Automatic roster refresh recovers CWLS registrations saved before the creation date was available and reports a failure after a bounded retry.
+Current release **0.4.1.47** for Dalamud API 15. Optional cooperative identification divides patrol points among up to four characters and shows their assignments on the map.
 
 ## Features
 
@@ -14,6 +14,7 @@ Current release **0.4.1.46** for Dalamud API 15. Automatic roster refresh recove
 - Count S-rank trigger progress
 - Notify on unobserved spawns and check risky-mob respawn-time data
 - Narrow down the next S-rank spawn location with automatic B-rank hunting
+- Coordinate B-rank kills and patrol assignments in the same area with HuntVoidWatcher 0.7.1.0 or later.
 - Patrol the current area without attacking, on an interval of 10–720 minutes
 - Receive shared A- and B-rank spawn observations from HuntVoidWatcher 0.7.0.0 or later
 
