@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.1.23** for Dalamud API 15. Scout improves ranged landing, ferry handoffs, and takeoff recovery. Newly discovered spawn locations appear in chat when shared spawn points are enabled.
+Current release **0.4.1.25** for Dalamud API 15. Shared S-rank spawn observations appear in purple and are excluded from Scout candidates.
 
 ## Features
 
