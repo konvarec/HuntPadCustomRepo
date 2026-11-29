@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.0** for Dalamud API 15. Cooperative identification compares total travel using each character's observation radius. The assignment legend is at the lower left of the map.
+Current release **0.4.2.1** for Dalamud API 15. Cooperative identification keeps point assignments stable as a participant's observation radius changes during patrol.
 
 ## Features
 
