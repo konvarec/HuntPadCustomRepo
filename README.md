@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.1.25** for Dalamud API 15. Shared S-rank spawn observations appear in purple and are excluded from Scout candidates.
+Current release **0.4.1.35** for Dalamud API 15. Scout and patrol can pause for selected players, then resume after Player Search confirms they have left the area.
 
 ## Features
 
