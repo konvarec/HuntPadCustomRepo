@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.1.35** for Dalamud API 15. Scout and patrol can pause for selected players, then resume after Player Search confirms they have left the area.
+Current release **0.4.1.36** for Dalamud API 15. The player pause settings group exclusions for friends, LS, CWLS, and individually selected characters in a shared section.
 
 ## Features
 
