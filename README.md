@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.7** for Dalamud API 15. Cooperative identification allows participants to attack the same B-rank together and shares one respawn countdown.
+Current release **0.4.2.8** for Dalamud API 15. During an active B-rank fight, approaching players no longer interrupt the attack. Proximity-based interruptions and configured player pauses take effect after combat.
 
 ## Features
 
