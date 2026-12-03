@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.8** for Dalamud API 15. During an active B-rank fight, approaching players no longer interrupt the attack. Proximity-based interruptions and configured player pauses take effect after combat.
+Current release **0.4.2.9** for Dalamud API 15. If automation is interrupted during combat, HuntPad can finish the engaged B-rank fight or move away from enemies. An optional setting summons the chocobo companion in Attacker Stance.
 
 ## Features
 
