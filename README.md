@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.9** for Dalamud API 15. If automation is interrupted during combat, HuntPad can finish the engaged B-rank fight or move away from enemies. An optional setting summons the chocobo companion in Attacker Stance.
+Current release **0.4.2.10** for Dalamud API 15. Automatic identification maintains a chocobo companion in Attacker Stance and uses Gysahl Greens when its time would run out before the identification session ends. This setting can be turned off in the identification options.
 
 ## Features
 
