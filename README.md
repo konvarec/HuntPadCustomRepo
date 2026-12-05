@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.13** for Dalamud API 15. Map display controls follow the map in a compact side panel. The map indicates an estimated S spawn once one candidate remains and shows the last locally observed A-rank spawn and time.
+Current release **0.4.2.14** for Dalamud API 15. Map display controls follow the map in a compact side panel. The map indicates an estimated S spawn once one candidate remains and shows the last locally observed A-rank spawn and time.
 
 ## Features
 
