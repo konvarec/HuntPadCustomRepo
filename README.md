@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.12** for Dalamud API 15. Automatic identification maintains a chocobo companion in Attacker Stance and uses Gysahl Greens when its time would run out before the identification session ends. This setting can be turned off in the identification options. Identification can resume an airborne respawn wait after a pause.
+Current release **0.4.2.13** for Dalamud API 15. Map display controls follow the map in a compact side panel. The map indicates an estimated S spawn once one candidate remains and shows the last locally observed A-rank spawn and time.
 
 ## Features
 
@@ -35,7 +35,7 @@ The access key is shared with Observer (HuntVoidWatcher). Do not post it in this
 ## Quick Start
 
 - Open the map: `/huntpad`
-- Show recorded spawn points with **●** and candidate rings with **◎** on the map
+- Open **表示切替** on the map for the **●**, **◎**, **視野**, **A日時**, and **#** display toggles
 - Open automatic identification (**自動特定**), single patrol (**1回巡回**), and recurring patrol (**定期巡回**) with `/huntpad scout`. All three modes require vnavmesh and Wrath Combo. Both patrol modes require a flying mount and Wrath Combo's automatic combat set to OFF.
 - To use Web map reports in HuntPad, enable shared spawn points and install HuntVoidWatcher 0.7.0.2 or later.
 - Fit the map to spawn points: enable **Auto-fit map to hunt spawn points** in shared settings
