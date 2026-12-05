@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.15** for Dalamud API 15. The map header includes display controls and a separate S-rank spawn information window. The monitoring card uses HuntVoidWatcher 0.7.1.4 or later.
+Current release **0.4.2.16** for Dalamud API 15. The map header includes display controls and a separate S-rank spawn information window. The monitoring card uses HuntVoidWatcher 0.7.1.4 or later.
 
 ## Features
 
