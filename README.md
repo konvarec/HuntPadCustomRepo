@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.18** for Dalamud API 15. Sequential identification supports a temporary ordered list and a respawn-aware automatic list. For automatic lists and cooperative sequential runs, use HuntVoidWatcher 0.7.1.5 or later. If a spawn coordinate has no navigable ground, patrols check it from a nearby valid observation point within sight.
+Current release **0.4.2.19** for Dalamud API 15. Sequential identification supports a temporary ordered list and a respawn-aware automatic list. For automatic lists and cooperative sequential runs, use HuntVoidWatcher 0.7.1.5 or later. If a spawn coordinate has no navigable ground, patrols check it from a nearby valid observation point within sight.
 
 ## Features
 
