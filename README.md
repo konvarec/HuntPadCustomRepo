@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.35** for Dalamud API 15. Initial setup shows loaded plugin versions, shared observations, and player pause lists. Map and notification preferences have their own tab. Cooperative groups can wait for members across area changes, including when a follower cannot travel to an area.
+Current release **0.4.2.36** for Dalamud API 15. Initial setup shows loaded plugin versions, shared observations, and player pause lists. Map and notification preferences have their own tab. After an interrupted teleport, identification can start again once the game confirms movement and casting have stopped.
 
 ## Features
 
