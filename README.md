@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.20** for Dalamud API 15. Sequential identification supports a temporary ordered list and a respawn-aware automatic list. For automatic lists and cooperative sequential runs, use HuntVoidWatcher 0.7.1.5 or later. If a spawn coordinate has no navigable ground, patrols check it from a nearby valid observation point within sight.
+Current release **0.4.2.35** for Dalamud API 15. Initial setup shows loaded plugin versions, shared observations, and player pause lists. Map and notification preferences have their own tab. Cooperative groups can wait for members across area changes, including when a follower cannot travel to an area.
 
 ## Features
 
@@ -38,8 +38,8 @@ The access key is shared with Observer (HuntVoidWatcher). Do not post it in this
 - Open **表示切替** on the map for the **●**, **◎**, **視野**, **A日時**, and **#** display toggles
 - Open automatic identification (**自動特定**), single patrol (**1回巡回**), and recurring patrol (**定期巡回**) with `/huntpad scout`. All three modes require vnavmesh and Wrath Combo. Both patrol modes require a flying mount and Wrath Combo's automatic combat set to OFF.
 - To use Web map reports in HuntPad, enable shared spawn points and install HuntVoidWatcher 0.7.0.2 or later.
-- Fit the map to spawn points: enable **Auto-fit map to hunt spawn points** in shared settings
-- Inspect spawn records: use **Copy POP record diagnostics** in shared settings
+- Fit the map to spawn points: enable **Auto-fit map to hunt spawn points** under **表示・通知 → 地図の表示**
+- Inspect spawn records: use **Copy POP record diagnostics** under **表示・通知 → 診断**
 
 ## Moving from 0.1.0.19 or Earlier
 
