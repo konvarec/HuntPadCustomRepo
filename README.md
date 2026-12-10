@@ -4,7 +4,7 @@
 
 HuntPad is an FFXIV / Dalamud companion for hunt activity. Open it with `/huntpad`.
 
-Current release **0.4.2.36** for Dalamud API 15. Initial setup shows loaded plugin versions, shared observations, and player pause lists. Map and notification preferences have their own tab. After an interrupted teleport, identification can start again once the game confirms movement and casting have stopped.
+Current release **0.4.2.38** for Dalamud API 15. Initial setup shows loaded plugin versions, shared observations, and player pause lists. Map and notification preferences have their own tab. Participants wait at their own B kills for 15 seconds and check for a nearby respawn. Scouts assigned two eligible B species prioritize the other species after two consecutive kills of the same one.
 
 ## Features
 
